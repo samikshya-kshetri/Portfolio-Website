@@ -1,7 +1,7 @@
 // ===== Yaha afno link/file haru rakhnus. Khali chhodeko button website ma dekhinna. =====
 const LINKS = {
   email: "",          // e.g. "yourname@gmail.com"
-  linkedin: "",       // full https:// link
+  linkedin: "https://www.linkedin.com/in/samikshya-kshetri/",
   resume: "",         // e.g. "assets/Samikshya-Kshetri-Resume.pdf"
   signupRepo: "",     // signup_automation repo ko full link
   signupVideo: "",    // e.g. "assets/signup-demo.mp4" or YouTube link
