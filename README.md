@@ -1,20 +1,18 @@
-# Samikshya Kshetri - Portfolio
+# Samikshya Kshetri · Portfolio 🌸
 
-## Folder
-    index.html   content
-    style.css    design
-    script.js    animation, menu, links
-    assets/      resume, demo video, QA files yaha halne
+My personal portfolio website. I'm a Computer Engineering (BCT) undergraduate interested in QA and data engineering.
 
-## Local ma herne
-index.html lai double-click garnus.
+## Highlights
+- Skills, projects, education and community work
+- Soft pink theme with subtle animations
+- Responsive on mobile and desktop
 
-## Links thapne
-script.js ko mathi LINKS bhitra afno email, resume, repo link rakhnus.
+## Built with
+HTML · CSS · JavaScript
 
-## Domain ma halne
-- cPanel hosting: File Manager > public_html bhitra yi sabai files upload garnus
-  (index.html sidhai public_html ma hunuparchha).
-- GitHub Pages: repo ma push garnus > Settings > Pages > branch select >
-  Custom domain ma afno domain lekhnus, ani domain provider ma DNS set garnus.
-- Netlify: folder drag-and-drop garnus > Domain settings ma domain thapnus.
+## Structure
+```
+├── index.html
+├── style.css
+├── script.js
+└── assets/
