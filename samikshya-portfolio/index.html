@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samikshya Kshetri | QA &amp; Data Engineer</title>
+  <meta name="description" content="Portfolio of Samikshya Kshetri, Computer Engineering (BCT) undergraduate and aspiring QA &amp; Data Engineer.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23c2366b'/><text x='16' y='21' font-size='13' text-anchor='middle' fill='white' font-family='sans-serif'>SK</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="blobs" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <header class="nav">
+    <a href="#home" class="logo">Samikshya<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img class="avatar" src="assets/profile.jpg" alt="Samikshya Kshetri" width="200" height="200">
+      <p class="badge"><span class="dot"></span> Open to daytime QA/QC internships &amp; junior roles</p>
+      <h1>Hi, I'm <em>Samikshya Kshetri</em></h1>
+      <p class="title">Computer Engineering Undergraduate · Aspiring QA &amp; Data Engineer</p>
+      <p class="bio">I take a methodical approach to software quality, designing test cases that probe the normal path, the wrong input and the edges. I also build data pipelines that turn messy real-world data into useful forecasts.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="https://github.com/samikshya-kshetri" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" data-link="resume" download hidden>Download Resume</a>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="reveal">Technical Skills</h2>
+      <div class="grid">
+        <article class="card reveal">
+          <h3>Quality Assurance &amp; Testing</h3>
+          <ul class="tags">
+            <li>Manual Test Case Design</li><li>Boundary Value Analysis</li><li>Equivalence Partitioning</li>
+            <li>API Testing (Postman, Newman)</li><li>Browser Automation (Python Playwright)</li><li>SQL Data Integrity Verification</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Programming &amp; Query Languages</h3>
+          <ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript</li><li>C/C++</li><li>HTML/CSS</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3>Data Science, ML &amp; Data Engineering</h3>
+          <ul class="tags">
+            <li>Time-Series Forecasting</li><li>XGBoost</li><li>GRU</li><li>Ridge Regression</li><li>Async Web Scraping</li>
+            <li>httpx</li><li>asyncio</li><li>BeautifulSoup</li><li>Pandas</li><li>NumPy</li><li>OpenCV</li><li>MediaPipe</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Databases</h3>
+          <ul class="tags"><li>PostgreSQL</li><li>MySQL</li></ul>
+        </article>
+        <article class="card reveal">
+          <h3>DevOps, Tools &amp; Environments</h3>
+          <ul class="tags">
+            <li>Git</li><li>GitHub</li><li>Docker</li><li>Linux (Ubuntu)</li><li>VMware Workstation</li>
+            <li>VS Code</li><li>Jupyter Notebook</li><li>LaTeX</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="reveal">Featured Projects</h2>
+      <div class="grid">
+        <article class="card project reveal">
+          <p class="kind">QA Automation</p>
+          <h3>Signup Form Test Automation</h3>
+          <p>Automated end-to-end validation testing of a signup form, covering positive, negative and boundary test cases.</p>
+          <ul class="tags"><li>Python</li><li>Playwright</li><li>Git</li></ul>
+          <div class="links">
+            <a data-link="signupRepo" target="_blank" rel="noopener" hidden>GitHub Repo →</a>
+            <a data-link="signupVideo" target="_blank" rel="noopener" hidden>Watch Demo →</a>
+          </div>
+        </article>
+        <article class="card project reveal">
+          <p class="kind">Major Project</p>
+          <h3>BazaarBhau: Kalimati Vegetable Price Forecasting</h3>
+          <p>End-to-end data pipeline and multivariate time-series forecasting for Nepal's Kalimati market, combining 2016–2026 price history with weather, fuel price and calendar features. Includes the Kalimati Vegetable Price Index (KVPI) and asynchronous daily web scrapers.</p>
+          <ul class="tags"><li>Python</li><li>httpx</li><li>asyncio</li><li>BeautifulSoup</li><li>XGBoost</li><li>GRU</li><li>Ridge</li></ul>
+          <div class="links">
+            <a data-link="bazaarRepo" target="_blank" rel="noopener" hidden>GitHub Repo →</a>
+            <a data-link="bazaarVideo" target="_blank" rel="noopener" hidden>Watch Demo →</a>
+          </div>
+        </article>
+        <article class="card project reveal">
+          <p class="kind">Minor Project</p>
+          <h3>AirTube: Hand Gesture YouTube Controller</h3>
+          <p>Real-time, webcam-based computer vision system for touchless media playback control, using a custom 1D-CNN + BiLSTM + Attention architecture.</p>
+          <ul class="tags"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>Flask</li></ul>
+          <div class="links">
+            <a data-link="airtubeRepo" target="_blank" rel="noopener" hidden>GitHub Repo →</a>
+            <a data-link="airtubeVideo" target="_blank" rel="noopener" hidden>Watch Demo →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Yo section script.js ma QA file ko link rakhepachi matra dekhinchha -->
+    <section id="qa" data-section="qa" hidden>
+      <h2 class="reveal">QA Testing Artifacts</h2>
+      <div class="grid">
+        <a class="card reveal" data-link="testPlan" target="_blank" rel="noopener" hidden><h3>Test Plan</h3><p>Scope, approach and test cases.</p></a>
+        <a class="card reveal" data-link="bugReport" target="_blank" rel="noopener" hidden><h3>Bug Report</h3><p>How I document a defect.</p></a>
+        <a class="card reveal" data-link="postman" target="_blank" rel="noopener" hidden><h3>Postman Collection</h3><p>API tests I wrote.</p></a>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="reveal">Education &amp; Training</h2>
+      <div class="timeline">
+        <article class="card reveal">
+          <p class="kind">Expected 2027</p>
+          <h3>Bachelor in Computer Engineering (BCT)</h3>
+          <p>Kantipur Engineering College, Tribhuvan University · Lalitpur</p>
+        </article>
+        <article class="card reveal">
+          <h3>Training &amp; Certifications</h3>
+          <ul class="list">
+            <li><strong>DevOps Training Program</strong>, Leapfrog Connect (Ongoing)</li>
+            <li><strong>Data Science with Python</strong> (30 hours), Kantipur Engineering College &amp; Broadway Infosys</li>
+            <li><strong>Web Development Training</strong> (30 hours)</li>
+            <li><strong>Self-paced coursework</strong> in Python, SQL and Data Analytics (DataCamp)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="community">
+      <h2 class="reveal">Community &amp; Leadership</h2>
+      <div class="grid">
+        <article class="card reveal"><h3>AWS User Group Nepal</h3><p>Committee member, handling technical workshop logistics and outreach.</p></article>
+        <article class="card reveal"><h3>KEC Events</h3><p>Organizing and hosting college technical events.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2 class="reveal">Let's Connect</h2>
+      <p class="reveal">Available for daytime QA/QC internships and junior engineering roles in Kathmandu, Lalitpur or remote.</p>
+
+      <form id="contactForm" class="card" hidden>
+        <label>Name <input type="text" name="name" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn primary">Send via Email</button>
+      </form>
+
+      <div class="actions reveal">
+        <a class="btn" data-link="email" hidden>Email Me</a>
+        <a class="btn" href="https://github.com/samikshya-kshetri" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" data-link="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> Samikshya Kshetri</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
